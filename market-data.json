@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "phase": "phase1",
-  "phaseTime": "2026-11-30 16:43:26",
+  "phase": "phase2_done",
+  "phaseTime": "2026-11-30 17:58:04",
   "totalCandidates": 24,
   "stocks": [
     {
@@ -20,9 +20,7 @@
       "v3Detail": "I20+P20+F20=60",
       "v3Industry": 20,
       "v3Perf": 20,
-      "v3Fund": 20,
-      "yesterdayClose": 226.84,
-      "openPrice": 225
+      "v3Fund": 20
     },
     {
       "name": "�м���",
@@ -40,9 +38,7 @@
       "v3Detail": "I20+P18+F20=58",
       "v3Industry": 20,
       "v3Perf": 18,
-      "v3Fund": 20,
-      "yesterdayClose": 516.15,
-      "openPrice": 510.99
+      "v3Fund": 20
     },
     {
       "name": "����ͨ��",
@@ -60,9 +56,7 @@
       "v3Detail": "I20+P14+F20=54",
       "v3Industry": 20,
       "v3Perf": 14,
-      "v3Fund": 20,
-      "yesterdayClose": 160.52,
-      "openPrice": 158
+      "v3Fund": 20
     },
     {
       "name": "����ʱ��",
@@ -80,9 +74,7 @@
       "v3Detail": "I20+P14+F20=54",
       "v3Industry": 20,
       "v3Perf": 14,
-      "v3Fund": 20,
-      "yesterdayClose": 215.89,
-      "openPrice": 214.29
+      "v3Fund": 20
     },
     {
       "name": "�й�ƽ��",
@@ -100,9 +92,7 @@
       "v3Detail": "I20+P14+F20=54",
       "v3Industry": 20,
       "v3Perf": 14,
-      "v3Fund": 20,
-      "yesterdayClose": 55.01,
-      "openPrice": 54.88
+      "v3Fund": 20
     },
     {
       "name": "�˳���Ϣ",
@@ -120,9 +110,7 @@
       "v3Detail": "I16+P20+F16=52",
       "v3Industry": 16,
       "v3Perf": 20,
-      "v3Fund": 16,
-      "yesterdayClose": 46.81,
-      "openPrice": 47.5
+      "v3Fund": 16
     }
   ],
   "allCandidates": [
@@ -265,6 +253,26 @@
       "changePercent": -0.03,
       "amount": 2707770600.96,
       "v3Score": 34
+    }
+  ],
+  "top2": [
+    {
+      "name": "����ʢ",
+      "code": "300502",
+      "v3Score": 60,
+      "changePercent": 5.98,
+      "currentPrice": 240.4,
+      "amount": 28919941600.23,
+      "rank": 1
+    },
+    {
+      "name": "�м���",
+      "code": "300308",
+      "v3Score": 58,
+      "changePercent": 3.11,
+      "currentPrice": 532.19,
+      "amount": 34993989963.13,
+      "rank": 2
     }
   ]
 }
