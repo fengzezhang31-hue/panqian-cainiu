@@ -1,75 +1,21 @@
 {
-  "date": "2026-12-02",
-  "phase": "phase2_done",
-  "phaseTime": "2026-12-02 01:30:25",
-  "totalCandidates": 22,
+  "date": "2026-12-03",
+  "phase": "phase1",
+  "phaseTime": "2026-12-03 05:43:28",
+  "totalCandidates": 24,
   "stocks": [
-    {
-      "name": "�м���",
-      "code": "300308",
-      "currentPrice": 494.81,
-      "bidPrice": 514,
-      "changePercent": -7.02,
-      "entityGain": -7.02,
-      "amount": 21868011739.95,
-      "volume": 43219499,
-      "high": 521.55,
-      "low": 492.1,
-      "prevClose": 532.19,
-      "v3Score": 56,
-      "v3Detail": "I20+P16+F20=56",
-      "v3Industry": 20,
-      "v3Perf": 16,
-      "v3Fund": 20
-    },
     {
       "name": "����ͨ��",
       "code": "300394",
-      "currentPrice": 153.01,
-      "bidPrice": 155.43,
-      "changePercent": -6.28,
-      "entityGain": -6.28,
-      "amount": 8221511441.06,
-      "volume": 52805121,
-      "high": 158.99,
-      "low": 152.08,
-      "prevClose": 163.27,
-      "v3Score": 56,
-      "v3Detail": "I20+P16+F20=56",
-      "v3Industry": 20,
-      "v3Perf": 16,
-      "v3Fund": 20
-    },
-    {
-      "name": "����ʢ",
-      "code": "300502",
-      "currentPrice": 220.92,
-      "bidPrice": 230.4,
-      "changePercent": -8.1,
-      "entityGain": -8.1,
-      "amount": 21201428583.26,
-      "volume": 93516349,
-      "high": 233.89,
-      "low": 220.58,
-      "prevClose": 240.4,
-      "v3Score": 56,
-      "v3Detail": "I20+P16+F20=56",
-      "v3Industry": 20,
-      "v3Perf": 16,
-      "v3Fund": 20
-    },
-    {
-      "name": "����ę́",
-      "code": "600519",
-      "currentPrice": 1481.06,
-      "bidPrice": 1464.33,
-      "changePercent": 1.06,
-      "entityGain": 1.06,
-      "amount": 5679880937,
-      "volume": 3856033,
-      "high": 1486.43,
-      "low": 1450.1,
-      "prevClose": 1465.5,
+      "currentPrice": 155.7,
+      "bidPrice": 157,
+      "changePercent": 1.76,
+      "entityGain": 1.76,
+      "amount": 7568815308.98,
+      "volume": 48397367,
+      "high": 159.4,
+      "low": 153.6,
+      "prevClose": 153.01,
       "v3Score": 54,
       "v3Detail": "I20+P14+F20=54",
       "v3Industry": 20,
@@ -79,15 +25,33 @@
     {
       "name": "����ʱ��",
       "code": "300750",
-      "currentPrice": 220,
-      "bidPrice": 215,
-      "changePercent": 0.55,
-      "entityGain": 0.55,
-      "amount": 11784543587.69,
-      "volume": 53599212,
-      "high": 222.96,
-      "low": 214.6,
-      "prevClose": 218.8,
+      "currentPrice": 212.8,
+      "bidPrice": 218.01,
+      "changePercent": -3.27,
+      "entityGain": -3.27,
+      "amount": 15694049694.36,
+      "volume": 74038698,
+      "high": 218.95,
+      "low": 205.75,
+      "prevClose": 220,
+      "v3Score": 54,
+      "v3Detail": "I20+P14+F20=54",
+      "v3Industry": 20,
+      "v3Perf": 14,
+      "v3Fund": 20
+    },
+    {
+      "name": "����ʢ",
+      "code": "300502",
+      "currentPrice": 221.98,
+      "bidPrice": 225,
+      "changePercent": 0.48,
+      "entityGain": 0.48,
+      "amount": 18029738278.49,
+      "volume": 80442971,
+      "high": 229.5,
+      "low": 220.63,
+      "prevClose": 220.92,
       "v3Score": 50,
       "v3Detail": "I20+P10+F20=50",
       "v3Industry": 20,
@@ -95,184 +59,200 @@
       "v3Fund": 20
     },
     {
-      "name": "���ǵ�",
-      "code": "002594",
-      "currentPrice": 76.82,
-      "bidPrice": 75.23,
-      "changePercent": 1.11,
-      "entityGain": 1.11,
-      "amount": 2186907005.47,
-      "volume": 28709761,
-      "high": 76.82,
-      "low": 74.74,
-      "prevClose": 75.98,
-      "v3Score": 46,
-      "v3Detail": "I16+P14+F16=46",
+      "name": "�Ͻ��ҵ",
+      "code": "601899",
+      "currentPrice": 24.26,
+      "bidPrice": 24.33,
+      "changePercent": -1.98,
+      "entityGain": -1.98,
+      "amount": 5267706076,
+      "volume": 217767296,
+      "high": 24.55,
+      "low": 23.91,
+      "prevClose": 24.75,
+      "v3Score": 50,
+      "v3Detail": "I20+P10+F20=50",
+      "v3Industry": 20,
+      "v3Perf": 10,
+      "v3Fund": 20
+    },
+    {
+      "name": "�˳���Ϣ",
+      "code": "000977",
+      "currentPrice": 50.47,
+      "bidPrice": 49,
+      "changePercent": 3.78,
+      "entityGain": 3.78,
+      "amount": 3594584308.32,
+      "volume": 71713706,
+      "high": 50.87,
+      "low": 49,
+      "prevClose": 48.63,
+      "v3Score": 50,
+      "v3Detail": "I16+P18+F16=50",
       "v3Industry": 16,
-      "v3Perf": 14,
+      "v3Perf": 18,
       "v3Fund": 16
-    }
-  ],
-  "allCandidates": [
-    {
-      "name": "�м���",
-      "code": "300308",
-      "changePercent": -7.02,
-      "amount": 21868011739.95,
-      "v3Score": 56
-    },
-    {
-      "name": "����ͨ��",
-      "code": "300394",
-      "changePercent": -6.28,
-      "amount": 8221511441.06,
-      "v3Score": 56
-    },
-    {
-      "name": "����ʢ",
-      "code": "300502",
-      "changePercent": -8.1,
-      "amount": 21201428583.26,
-      "v3Score": 56
     },
     {
       "name": "����ę́",
       "code": "600519",
-      "changePercent": 1.06,
-      "amount": 5679880937,
+      "currentPrice": 1481.78,
+      "bidPrice": 1470.58,
+      "changePercent": 0.05,
+      "entityGain": 0.05,
+      "amount": 5897556354,
+      "volume": 3982832,
+      "high": 1494.74,
+      "low": 1462,
+      "prevClose": 1481.06,
+      "v3Score": 46,
+      "v3Detail": "I20+P6+F20=46",
+      "v3Industry": 20,
+      "v3Perf": 6,
+      "v3Fund": 20
+    }
+  ],
+  "allCandidates": [
+    {
+      "name": "����ͨ��",
+      "code": "300394",
+      "changePercent": 1.76,
+      "amount": 7568815308.98,
       "v3Score": 54
     },
     {
       "name": "����ʱ��",
       "code": "300750",
-      "changePercent": 0.55,
-      "amount": 11784543587.69,
+      "changePercent": -3.27,
+      "amount": 15694049694.36,
+      "v3Score": 54
+    },
+    {
+      "name": "����ʢ",
+      "code": "300502",
+      "changePercent": 0.48,
+      "amount": 18029738278.49,
       "v3Score": 50
+    },
+    {
+      "name": "�Ͻ��ҵ",
+      "code": "601899",
+      "changePercent": -1.98,
+      "amount": 5267706076,
+      "v3Score": 50
+    },
+    {
+      "name": "�˳���Ϣ",
+      "code": "000977",
+      "changePercent": 3.78,
+      "amount": 3594584308.32,
+      "v3Score": 50
+    },
+    {
+      "name": "����ę́",
+      "code": "600519",
+      "changePercent": 0.05,
+      "amount": 5897556354,
+      "v3Score": 46
+    },
+    {
+      "name": "�� �� Һ",
+      "code": "000858",
+      "changePercent": 2.97,
+      "amount": 2894066404.87,
+      "v3Score": 46
     },
     {
       "name": "���ǵ�",
       "code": "002594",
-      "changePercent": 1.11,
-      "amount": 2186907005.47,
+      "changePercent": -3.87,
+      "amount": 4053607672.7,
       "v3Score": 46
     },
     {
-      "name": "�����Ƹ�",
-      "code": "300059",
-      "changePercent": -2.37,
-      "amount": 3819010936.74,
-      "v3Score": 42
-    },
-    {
-      "name": "��������",
-      "code": "600036",
-      "changePercent": 0.83,
-      "amount": 3952142770,
+      "name": "�м���",
+      "code": "300308",
+      "changePercent": -0.04,
+      "amount": 17991433950.94,
       "v3Score": 42
     },
     {
       "name": "��������",
       "code": "600900",
-      "changePercent": 0.74,
-      "amount": 3344945934,
+      "changePercent": -1.02,
+      "amount": 3074078518,
       "v3Score": 42
     },
     {
       "name": "�й�ƽ��",
       "code": "601318",
-      "changePercent": 0.72,
-      "amount": 3219525486,
+      "changePercent": -1.14,
+      "amount": 2506810834,
       "v3Score": 42
-    },
-    {
-      "name": "�˳���Ϣ",
-      "code": "000977",
-      "changePercent": -2.27,
-      "amount": 3263892464.02,
-      "v3Score": 42
-    },
-    {
-      "name": "��Ѷ����",
-      "code": "002475",
-      "changePercent": -1.94,
-      "amount": 3909860933.25,
-      "v3Score": 42
-    },
-    {
-      "name": "�Ͻ��ҵ",
-      "code": "601899",
-      "changePercent": -0.6,
-      "amount": 4610231853,
-      "v3Score": 38
-    },
-    {
-      "name": "��������",
-      "code": "002142",
-      "changePercent": 1.35,
-      "amount": 1057892318.98,
-      "v3Score": 38
-    },
-    {
-      "name": "�й�ʯ��",
-      "code": "601857",
-      "changePercent": 0.97,
-      "amount": 1766097406,
-      "v3Score": 34
-    },
-    {
-      "name": "�ƴ�Ѷ��",
-      "code": "002230",
-      "changePercent": -1.99,
-      "amount": 944386276.9,
-      "v3Score": 34
-    },
-    {
-      "name": "���ļ���",
-      "code": "000333",
-      "changePercent": -0.09,
-      "amount": 2779003916.61,
-      "v3Score": 34
-    },
-    {
-      "name": "�㽭����",
-      "code": "002703",
-      "changePercent": 0.07,
-      "amount": 591398623.21,
-      "v3Score": 30
-    },
-    {
-      "name": "��������",
-      "code": "000651",
-      "changePercent": 0.3,
-      "amount": 1449390612.72,
-      "v3Score": 30
     },
     {
       "name": "�����Ͻ�",
       "code": "000568",
-      "changePercent": 0.22,
-      "amount": 915538813.1,
-      "v3Score": 30
-    }
-  ],
-  "top2": [
-    {
-      "name": "�м���",
-      "code": "300308",
-      "v3Score": 56,
-      "changePercent": -7.02,
-      "currentPrice": 494.81,
-      "amount": 21868011739.95,
-      "rank": 1
+      "changePercent": 3.26,
+      "amount": 1557784403.16,
+      "v3Score": 42
     },
     {
-      "name": "����ͨ��",
-      "code": "300394",
-      "v3Score": 56,
-      "changePercent": -6.28,
-      "currentPrice": 153.01,
-      "amount": 8221511441.06,
-      "rank": 2
+      "name": "��������",
+      "code": "600036",
+      "changePercent": -0.83,
+      "amount": 3051907985,
+      "v3Score": 38
+    },
+    {
+      "name": "�㽭����",
+      "code": "002703",
+      "changePercent": 2.37,
+      "amount": 565027545.94,
+      "v3Score": 38
+    },
+    {
+      "name": "�ƴ�Ѷ��",
+      "code": "002230",
+      "changePercent": 1.7,
+      "amount": 1151270023.66,
+      "v3Score": 38
+    },
+    {
+      "name": "���ļ���",
+      "code": "000333",
+      "changePercent": -0.78,
+      "amount": 2545910667.43,
+      "v3Score": 38
+    },
+    {
+      "name": "��Ѷ����",
+      "code": "002475",
+      "changePercent": -0.84,
+      "amount": 4232023321.44,
+      "v3Score": 38
+    },
+    {
+      "name": "ͬ��˳",
+      "code": "300033",
+      "changePercent": -0.19,
+      "amount": 2255269567.77,
+      "v3Score": 34
+    },
+    {
+      "name": "�����Ƹ�",
+      "code": "300059",
+      "changePercent": -0.16,
+      "amount": 3870519399.26,
+      "v3Score": 34
+    },
+    {
+      "name": "�й�ʯ��",
+      "code": "601857",
+      "changePercent": 0.8,
+      "amount": 1318819817,
+      "v3Score": 34
     }
   ]
 }
