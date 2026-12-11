@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "phase": "phase1",
-  "phaseTime": "2026-12-11 23:24:20",
+  "date": "2026-12-12",
+  "phase": "phase2_done",
+  "phaseTime": "2026-12-12 00:32:52",
   "totalCandidates": 23,
   "stocks": [
     {
@@ -20,9 +20,7 @@
       "v3Detail": "I20+P14+F20=54",
       "v3Industry": 20,
       "v3Perf": 14,
-      "v3Fund": 20,
-      "yesterdayClose": 202.12,
-      "openPrice": 198.8
+      "v3Fund": 20
     },
     {
       "name": "����ę́",
@@ -40,9 +38,7 @@
       "v3Detail": "I20+P14+F20=54",
       "v3Industry": 20,
       "v3Perf": 14,
-      "v3Fund": 20,
-      "yesterdayClose": 1525.52,
-      "openPrice": 1538.68
+      "v3Fund": 20
     },
     {
       "name": "�м���",
@@ -60,9 +56,7 @@
       "v3Detail": "I20+P10+F20=50",
       "v3Industry": 20,
       "v3Perf": 10,
-      "v3Fund": 20,
-      "yesterdayClose": 413.55,
-      "openPrice": 390
+      "v3Fund": 20
     },
     {
       "name": "����ͨ��",
@@ -80,9 +74,7 @@
       "v3Detail": "I20+P10+F20=50",
       "v3Industry": 20,
       "v3Perf": 10,
-      "v3Fund": 20,
-      "yesterdayClose": 138.55,
-      "openPrice": 130
+      "v3Fund": 20
     },
     {
       "name": "����ʢ",
@@ -100,9 +92,7 @@
       "v3Detail": "I20+P10+F20=50",
       "v3Industry": 20,
       "v3Perf": 10,
-      "v3Fund": 20,
-      "yesterdayClose": 183.53,
-      "openPrice": 173
+      "v3Fund": 20
     },
     {
       "name": "��������",
@@ -120,9 +110,7 @@
       "v3Detail": "I16+P14+F16=46",
       "v3Industry": 16,
       "v3Perf": 14,
-      "v3Fund": 16,
-      "yesterdayClose": 30.3,
-      "openPrice": 30.48
+      "v3Fund": 16
     }
   ],
   "allCandidates": [
@@ -265,6 +253,26 @@
       "changePercent": -1.84,
       "amount": 1566642620.81,
       "v3Score": 34
+    }
+  ],
+  "top2": [
+    {
+      "name": "����ʱ��",
+      "code": "300750",
+      "v3Score": 54,
+      "changePercent": 2.09,
+      "currentPrice": 206.34,
+      "amount": 11233335270.52,
+      "rank": 1
+    },
+    {
+      "name": "����ę́",
+      "code": "600519",
+      "v3Score": 54,
+      "changePercent": 1.08,
+      "currentPrice": 1542,
+      "amount": 7631113358,
+      "rank": 2
     }
   ]
 }
