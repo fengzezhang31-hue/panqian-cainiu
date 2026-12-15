@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-14",
-  "time": "2026-12-14 23:49:42",
+  "date": "2026-12-16",
+  "time": "2026-12-16 04:25:15",
   "top2": [
-    {
-      "name": "���ǵ�",
-      "code": "002594",
-      "v3Score": 60,
-      "changePercent": 5.17,
-      "currentPrice": 77.15,
-      "amount": 5928799821.26,
-      "rank": 1
-    },
     {
       "name": "����ͨ��",
       "code": "300394",
-      "v3Score": 58,
-      "changePercent": 4.8,
-      "currentPrice": 141.13,
-      "amount": 7426029431.91,
+      "v3Score": 54,
+      "changePercent": 1.9,
+      "currentPrice": 143.81,
+      "amount": 6057655201.42,
+      "rank": 1
+    },
+    {
+      "name": "����ʢ",
+      "code": "300502",
+      "v3Score": 54,
+      "changePercent": 2.81,
+      "currentPrice": 189,
+      "amount": 12264471342.64,
       "rank": 2
     }
   ]
