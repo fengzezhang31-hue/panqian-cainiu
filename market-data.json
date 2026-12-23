@@ -7,10 +7,10 @@
     {
       "name": "�м���",
       "code": "300308",
-      "currentPrice": 375.44,
+      "currentPrice": 375.61,
       "bidPrice": 402,
-      "changePercent": -6.47,
-      "entityGain": -6.47,
+      "changePercent": -6.43,
+      "entityGain": -6.43,
       "amount": 13509543998.37,
       "volume": 34648616,
       "high": 404.99,
@@ -20,15 +20,17 @@
       "v3Detail": "I20+P16+F20=56",
       "v3Industry": 20,
       "v3Perf": 16,
-      "v3Fund": 20
+      "v3Fund": 20,
+      "yesterdayClose": 401.43,
+      "openPrice": 402
     },
     {
       "name": "����ʢ",
       "code": "300502",
-      "currentPrice": 161.73,
+      "currentPrice": 161.65,
       "bidPrice": 173.49,
-      "changePercent": -6.99,
-      "entityGain": -6.99,
+      "changePercent": -7.03,
+      "entityGain": -7.03,
       "amount": 11448764679.85,
       "volume": 67932598,
       "high": 175.45,
@@ -38,15 +40,17 @@
       "v3Detail": "I20+P16+F20=56",
       "v3Industry": 20,
       "v3Perf": 16,
-      "v3Fund": 20
+      "v3Fund": 20,
+      "yesterdayClose": 173.88,
+      "openPrice": 173.49
     },
     {
       "name": "����ͨ��",
       "code": "300394",
-      "currentPrice": 132.91,
+      "currentPrice": 132.65,
       "bidPrice": 137.45,
-      "changePercent": -3.03,
-      "entityGain": -3.03,
+      "changePercent": -3.22,
+      "entityGain": -3.22,
       "amount": 5117352623.39,
       "volume": 37634465,
       "high": 139.84,
@@ -56,15 +60,17 @@
       "v3Detail": "I20+P14+F20=54",
       "v3Industry": 20,
       "v3Perf": 14,
-      "v3Fund": 20
+      "v3Fund": 20,
+      "yesterdayClose": 137.07,
+      "openPrice": 137.45
     },
     {
       "name": "����ʱ��",
       "code": "300750",
-      "currentPrice": 209.82,
+      "currentPrice": 209.87,
       "bidPrice": 209.5,
-      "changePercent": 0.99,
-      "entityGain": 0.99,
+      "changePercent": 1.02,
+      "entityGain": 1.02,
       "amount": 6236674928.6,
       "volume": 29656060,
       "high": 211.76,
@@ -74,15 +80,17 @@
       "v3Detail": "I20+P10+F20=50",
       "v3Industry": 20,
       "v3Perf": 10,
-      "v3Fund": 20
+      "v3Fund": 20,
+      "yesterdayClose": 207.76,
+      "openPrice": 209.5
     },
     {
       "name": "��������",
       "code": "600036",
-      "currentPrice": 43.87,
+      "currentPrice": 43.85,
       "bidPrice": 42.82,
-      "changePercent": 2.19,
-      "entityGain": 2.19,
+      "changePercent": 2.14,
+      "entityGain": 2.14,
       "amount": 3795270367,
       "volume": 87308457,
       "high": 43.88,
@@ -92,7 +100,9 @@
       "v3Detail": "I16+P14+F16=46",
       "v3Industry": 16,
       "v3Perf": 14,
-      "v3Fund": 16
+      "v3Fund": 16,
+      "yesterdayClose": 42.93,
+      "openPrice": 42.82
     },
     {
       "name": "�й�ƽ��",
@@ -110,7 +120,9 @@
       "v3Detail": "I16+P14+F16=46",
       "v3Industry": 16,
       "v3Perf": 14,
-      "v3Fund": 16
+      "v3Fund": 16,
+      "yesterdayClose": 54.26,
+      "openPrice": 54.1
     }
   ],
   "allCandidates": [
