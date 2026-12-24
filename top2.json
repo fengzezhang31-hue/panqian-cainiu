@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-23",
-  "time": "2026-12-23 15:22:55",
+  "date": "2026-12-24",
+  "time": "2026-12-24 15:30:36",
   "top2": [
     {
       "name": "�м���",
       "code": "300308",
-      "v3Score": 56,
-      "changePercent": -6.38,
-      "currentPrice": 375.83,
-      "amount": 17547261474.01,
+      "v3Score": 50,
+      "changePercent": 0.47,
+      "currentPrice": 377.6,
+      "amount": 10842590024.91,
       "rank": 1
     },
     {
-      "name": "����ʢ",
-      "code": "300502",
-      "v3Score": 56,
-      "changePercent": -6,
-      "currentPrice": 163.45,
-      "amount": 14247258150,
+      "name": "����ͨ��",
+      "code": "300394",
+      "v3Score": 50,
+      "changePercent": -2.86,
+      "currentPrice": 129.7,
+      "amount": 5297247505.82,
       "rank": 2
     }
   ]
