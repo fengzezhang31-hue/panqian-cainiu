@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "phase": "phase1",
-  "phaseTime": "2027-01-01 15:16:45",
+  "phase": "phase2_done",
+  "phaseTime": "2027-01-01 16:33:11",
   "totalCandidates": 24,
   "stocks": [
     {
@@ -20,9 +20,7 @@
       "v3Detail": "I20+P20+F20=60",
       "v3Industry": 20,
       "v3Perf": 20,
-      "v3Fund": 20,
-      "yesterdayClose": 24.84,
-      "openPrice": 24.7
+      "v3Fund": 20
     },
     {
       "name": "��Ѷ����",
@@ -40,9 +38,7 @@
       "v3Detail": "I20+P20+F20=60",
       "v3Industry": 20,
       "v3Perf": 20,
-      "v3Fund": 20,
-      "yesterdayClose": 46.54,
-      "openPrice": 46.4
+      "v3Fund": 20
     },
     {
       "name": "����ʢ",
@@ -60,9 +56,7 @@
       "v3Detail": "I20+P10+F20=50",
       "v3Industry": 20,
       "v3Perf": 10,
-      "v3Fund": 20,
-      "yesterdayClose": 155.41,
-      "openPrice": 154.41
+      "v3Fund": 20
     },
     {
       "name": "�˳���Ϣ",
@@ -80,9 +74,7 @@
       "v3Detail": "I16+P18+F16=50",
       "v3Industry": 16,
       "v3Perf": 18,
-      "v3Fund": 16,
-      "yesterdayClose": 44.74,
-      "openPrice": 44.6
+      "v3Fund": 16
     },
     {
       "name": "�м���",
@@ -100,9 +92,7 @@
       "v3Detail": "I20+P6+F20=46",
       "v3Industry": 20,
       "v3Perf": 6,
-      "v3Fund": 20,
-      "yesterdayClose": 368.25,
-      "openPrice": 368.13
+      "v3Fund": 20
     },
     {
       "name": "����ʱ��",
@@ -120,9 +110,7 @@
       "v3Detail": "I20+P6+F20=46",
       "v3Industry": 20,
       "v3Perf": 6,
-      "v3Fund": 20,
-      "yesterdayClose": 215.85,
-      "openPrice": 214.99
+      "v3Fund": 20
     }
   ],
   "allCandidates": [
@@ -265,6 +253,26 @@
       "changePercent": 0.69,
       "amount": 1492890774.75,
       "v3Score": 34
+    }
+  ],
+  "top2": [
+    {
+      "name": "�Ͻ��ҵ",
+      "code": "601899",
+      "v3Score": 60,
+      "changePercent": 8.9,
+      "currentPrice": 27.05,
+      "amount": 13010405939,
+      "rank": 1
+    },
+    {
+      "name": "��Ѷ����",
+      "code": "002475",
+      "v3Score": 60,
+      "changePercent": 5.16,
+      "currentPrice": 48.94,
+      "amount": 5198740168.41,
+      "rank": 2
     }
   ]
 }
