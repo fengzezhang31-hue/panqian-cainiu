@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "phase": "phase2_done",
-  "phaseTime": "2026-12-31 16:01:15",
+  "date": "2027-01-01",
+  "phase": "phase1",
+  "phaseTime": "2027-01-01 15:16:45",
   "totalCandidates": 24,
   "stocks": [
     {
@@ -253,26 +253,6 @@
       "changePercent": 0.69,
       "amount": 1492890774.75,
       "v3Score": 34
-    }
-  ],
-  "top2": [
-    {
-      "name": "�Ͻ��ҵ",
-      "code": "601899",
-      "v3Score": 60,
-      "changePercent": 8.9,
-      "currentPrice": 27.05,
-      "amount": 13010405939,
-      "rank": 1
-    },
-    {
-      "name": "��Ѷ����",
-      "code": "002475",
-      "v3Score": 60,
-      "changePercent": 5.16,
-      "currentPrice": 48.94,
-      "amount": 5198740168.41,
-      "rank": 2
     }
   ]
 }
